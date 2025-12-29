@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
   <h1>Urban Sound Classification</h1>
   <p>Interactive dashboard for urban noise analytics with FastAPI + React</p>
   <p>
@@ -209,3 +209,4 @@ Add screenshots to showcase the UI and maps. Suggested paths:
 - `docs/screenshots/hotspots.png`
 - `docs/screenshots/anomalies.png`
 - `docs/screenshots/audio-explorer.png`
+
